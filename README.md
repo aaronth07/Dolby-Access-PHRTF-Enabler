@@ -8,6 +8,16 @@ Compared with the previously published 2.0 release, this version also includes n
 
 ![Dolby PHRTF controls](docs/images/app-dolby.png)
 
+_Coming in  3.0.0-alpha.7 – Expected next release_
+- Custom room acoustics with six presets, adjustable size, decay, damping, diffusion, width and early/late reflections.
+- Expanded Dolby and DTS controls, including independent room levels, feedback, saved room presets and native EQ management.
+- Persistent HRTF presets with saved DTS conversions, eliminating redundant SOFA conversion.
+- Advanced headphone EQ with automatic gain compensation and combined frequency response graphs with fractional-octave smoothing.
+- Headtracking and stereo spatialization, including custom WAV and SingleRoomSRIR reverb convolution.
+- New exports for HeSuVi, room impulse responses, frequency response graphs and Dolby personalized headphone profiles to SOFA.
+- UI improvements and bug fixes, including Dolby profile activation, factory reset and Windows compatibility.
+Alpha.8 introduces an optional spatial renderer override with arbitrary object routing, multichannel convolution, crosstalk cancellation and physical speaker rendering. Live application compatibility remains under development.
+
 ## Run
 
 Download the portable EXE from the [latest release](https://github.com/aaronth07/Dolby-Access-PHRTF-Enabler/releases/latest), or extract the Windows x64 folder ZIP and run `DolbyAccessPhrtfEnabler.exe`. The portable launcher verifies its bundled files and extracts them under `%LOCALAPPDATA%\AtmosProfile\cache`. Application runtimes and the SOFA converter are included.
